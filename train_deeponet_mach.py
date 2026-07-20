@@ -4,7 +4,7 @@ DeepONet 训练代码 - 喷管马赫数分布预测
 
 Branch Net: 编码面积分布 (维度: 100)
 Trunk Net: 编码坐标点 (维度: 1)
-Output: 马赫数分布 (维度: 100)
+Output: 马赫数分布 (维度: 100), 修改1
 """
 
 import torch
